@@ -76,7 +76,6 @@ nav a[aria-current] { background: #fff; color: #403eb0; font-weight: 600; }
 .text li + li { margin-top: 0.4rem; }
 .contact { background: var(--panel); border-radius: 1.25rem; padding: 1.5rem; }
 .contact h2 { margin-top: 0; }
-.todo { background: #ffd84d; color: #1c1b2e; padding: 0.1em 0.4em; border-radius: 0.3em; }
 
 footer { margin-top: 5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9375rem; }
 footer .wrap { padding-block: 1.75rem 2.5rem; }
